@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "fccs-agent": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "cli.mcp_server"
+      ],
+      "cwd": "/path/to/fccs-mcp-ag-server-macos",
+      "env": {
+        "FCCS_MOCK_MODE": "true"
+      }
+    }
+  }
+}
